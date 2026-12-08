@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="poster" x2="1" y2="1"><stop stop-color="#111936"/><stop offset=".55" stop-color="#4338ca"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+    <radialGradient id="spot"><stop stop-color="#f9a8d4" stop-opacity=".8"/><stop offset="1" stop-color="#f9a8d4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#poster)"/>
+  <circle cx="230" cy="130" r="260" fill="url(#spot)"/>
+  <circle cx="970" cy="120" r="300" fill="url(#spot)" opacity=".65"/>
+  <path d="M0 520q95-110 190 0t190 0 190 0 190 0 190 0 190 0 190 0v155H0z" fill="#0b1025"/>
+  <circle cx="600" cy="280" r="92" fill="#ffffff" opacity=".16" stroke="#fff" stroke-width="4"/>
+  <path d="m574 224 92 56-92 56z" fill="#fff"/>
+  <text x="600" y="455" fill="#fff" font-family="Arial, sans-serif" font-size="54" font-weight="700" text-anchor="middle" letter-spacing="5">EVENT HIGHLIGHTS</text>
+  <text x="600" y="505" fill="#ccfbf1" font-family="Arial, sans-serif" font-size="25" text-anchor="middle">Discover • Book • Celebrate</text>
+</svg>

@@ -1,38 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Learn more about our Event Booking Platform.">
-    <title>Event Booking Platform | About Us</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+<?php
+$pageTitle = "Event Booking Platform | About Us";
+$pageHeading = "About Us";
+$pageSubtitle = "Learn more about our event booking services.";
+require __DIR__ . "/includes/header.php";
+?>
 
-<body>
-
-    <header>
-        <div class="header-container">
-            <a href="index.html" class="logo-link">
-                <img src="images/logo.png" alt="Event Booking Platform Logo" class="logo">
-            </a>
-
-            <h1>About Us</h1>
-            <p>Learn more about our event booking services.</p>
-        </div>
-
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="data.html">Events Table</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
+<main>
 
         <section class="content-section">
             <h2>Who We Are</h2>
@@ -125,12 +98,12 @@
 
             <div class="image-container">
                 <figure>
-                    <img src="images/concert.jpg" alt="A music concert">
+                    <img src="images/concert.jpg" alt="Concert audience celebrating beneath falling confetti">
                     <figcaption>Music Concert</figcaption>
                 </figure>
 
                 <figure>
-                    <img src="images/conference.jpg" alt="A business conference">
+                    <img src="images/conference.jpg" alt="Audience attending a technology conference">
                     <figcaption>Business Conference</figcaption>
                 </figure>
             </div>
@@ -147,9 +120,4 @@
 
     </main>
 
-    <footer>
-        <p>&copy; 2026 Event Booking Platform. All rights reserved.</p>
-    </footer>
-
-</body>
-</html>
+<?php require __DIR__ . "/includes/footer.php"; ?>

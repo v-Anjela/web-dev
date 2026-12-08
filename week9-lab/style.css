@@ -1,0 +1,146 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #F4F6F9;
+    color: #172554;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+header,
+main {
+    width: min(100%, 850px);
+    margin: 0 auto;
+}
+
+header {
+    padding: 16px;
+    background-color: #172554;
+    color: #FFFFFF;
+}
+
+header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+header nav a {
+    color: #FFFFFF;
+}
+
+main {
+    padding: 20px 0;
+}
+
+input,
+textarea {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    min-height: 42px;
+    margin: 4px 0 12px;
+    padding: 8px 10px;
+    border: 1px solid #64748B;
+    border-radius: 4px;
+    font: inherit;
+}
+
+textarea {
+    min-height: 90px;
+}
+
+button {
+    min-height: 44px;
+    margin: 6px 6px 6px 0;
+    padding: 8px 14px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #2563EB;
+    color: #FFFFFF;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #F28C28;
+    outline-offset: 2px;
+}
+
+.notice {
+    margin: 16px 0;
+    padding: 12px;
+    background-color: #FFF3CD;
+    color: #172554;
+}
+
+.highlight {
+    background-color: #FFF3CD;
+    padding: 12px;
+}
+
+.hidden {
+    display: none;
+}
+
+.dark {
+    background-color: #111827;
+    color: #F9FAFB;
+}
+
+.dark header {
+    background-color: #030712;
+}
+
+.dark .notice,
+.dark .highlight {
+    background-color: #374151;
+    color: #F9FAFB;
+}
+
+.done {
+    color: #64748B;
+    text-decoration: line-through;
+}
+
+#taskList,
+#unitList {
+    padding-left: 24px;
+}
+
+#taskList li {
+    margin: 8px 0;
+}
+
+.task-text {
+    cursor: pointer;
+}
+
+#logo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+form {
+    margin-top: 24px;
+    padding: 16px;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+}
+
+.dark form {
+    border-color: #64748B;
+    background-color: #1F2937;
+    color: #F9FAFB;
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Week 10 Lab</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1 id="greeting">Welcome</h1>
+
+        <form id="regForm" novalidate>
+            <h2>Registration</h2>
+            <label for="fullName">Full name</label>
+            <input id="fullName" type="text" autocomplete="name">
+            <p class="error" aria-live="polite"></p>
+
+            <label for="email">Email</label>
+            <input id="email" type="email" autocomplete="email">
+            <p class="error" aria-live="polite"></p>
+
+            <label for="age">Age</label>
+            <input id="age" type="number" min="16" max="100" step="1">
+            <p class="error" aria-live="polite"></p>
+
+            <label for="password">Password</label>
+            <input id="password" type="password" autocomplete="new-password">
+            <p class="error" aria-live="polite"></p>
+
+            <label for="confirm">Confirm password</label>
+            <input id="confirm" type="password" autocomplete="new-password">
+            <p class="error" aria-live="polite"></p>
+
+            <button type="submit">Register</button>
+            <p id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+
+        <section>
+            <h2>Preferences</h2>
+            <label for="prefName">Preferred name</label>
+            <input id="prefName" type="text" autocomplete="nickname">
+            <button id="saveName" type="button">Save</button>
+            <button id="forgetName" type="button">Forget me</button>
+            <p id="prefMsg" role="status" aria-live="polite"></p>
+
+            <label for="theme">Theme</label>
+            <select id="theme">
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+            </select>
+        </section>
+
+        <section>
+            <h2>Saved tasks</h2>
+            <label for="taskInput">New task</label>
+            <input id="taskInput" type="text">
+            <button id="addTask" type="button">Add task</button>
+            <p id="taskMsg" role="status" aria-live="polite"></p>
+            <ul id="taskList"></ul>
+            <p id="taskCount" aria-live="polite">0 tasks</p>
+        </section>
+
+        <section>
+            <h2>Cookie test</h2>
+            <button id="deleteThemeCookie" type="button">Delete theme cookie</button>
+            <button id="setLangCookie" type="button">Set lang=en test cookie</button>
+            <p id="cookieMsg" role="status" aria-live="polite"></p>
+        </section>
+
+    </main>
+</body>
+</html>

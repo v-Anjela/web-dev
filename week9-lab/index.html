@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Week 9 Lab</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1 id="pageTitle">My Page</h1>
+        <button id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav id="menu" class="hidden" aria-label="Main navigation">
+            <a href="#">Home</a>
+            <a id="uniLink" href="#">University</a>
+        </nav>
+    </header>
+
+    <main>
+        <p id="welcome">Welcome to the lab.</p>
+        <img id="logo" src="../images/kibabii-logo.svg" alt="Kibabii University logo">
+        <div class="notice">Lab 9 is due on Friday.</div>
+        <button id="themeBtn" type="button">Dark mode</button>
+
+        <h2>My units</h2>
+        <label for="unitSearch">Search units</label>
+        <input id="unitSearch" type="search" placeholder="Type a unit code or title">
+        <ul id="unitList">
+            <li class="unit">CSC 2130</li>
+            <li class="unit">CSC 2110</li>
+        </ul>
+        <button id="clearUnitsBtn" type="button">Clear list</button>
+
+        <label for="nameInput">Your name</label>
+        <input id="nameInput" type="text">
+        <p id="greeting" aria-live="polite">Hello, guest!</p>
+
+        <h2>To-do list</h2>
+        <label for="taskInput">New task</label>
+        <input id="taskInput" type="text">
+        <button id="addBtn" type="button">Add</button>
+        <p id="taskMsg" role="status" aria-live="polite"></p>
+        <ul id="taskList"></ul>
+        <p id="taskCount" aria-live="polite">0 tasks</p>
+
+        <h2>Element content example</h2>
+        <p id="greetingDemo">The script compares innerHTML and textContent.</p>
+
+        <form id="contactForm">
+            <h2>Contact</h2>
+            <label for="contactEmail">Email</label>
+            <input id="contactEmail" type="email">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage"></textarea>
+            <button type="submit">Send message</button>
+        </form>
+
+        <section>
+            <h2>DOM selector results</h2>
+            <p>Open the browser Console to see the selection and tree results.</p>
+        </section>
+    </main>
+</body>
+</html>

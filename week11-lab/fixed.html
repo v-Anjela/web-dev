@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bungoma Community Clinic | Appointment booking</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 24px;
+            background: #FFFFFF;
+            color: #1F2937;
+            font: 16px/1.6 Arial, Helvetica, sans-serif;
+        }
+
+        h1,
+        h2 {
+            color: #163B70;
+        }
+
+        img {
+            display: block;
+            width: min(100%, 360px);
+            height: auto;
+            margin: 16px 0;
+        }
+
+        form {
+            margin: 20px 0 32px;
+        }
+
+        label {
+            display: block;
+            margin: 12px 0 4px;
+            font-weight: 700;
+        }
+
+        input {
+            width: 100%;
+            min-height: 44px;
+            padding: 8px 10px;
+            border: 1px solid #475569;
+            border-radius: 4px;
+            font: inherit;
+        }
+
+        button {
+            min-height: 44px;
+            margin-top: 12px;
+            padding: 8px 18px;
+            border: 0;
+            border-radius: 4px;
+            background: #1D4ED8;
+            color: #FFFFFF;
+            font: inherit;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        :focus-visible {
+            outline: 3px solid #B45309;
+            outline-offset: 3px;
+        }
+
+        .error {
+            color: #B91C1C;
+        }
+
+        .error[hidden] {
+            display: none;
+        }
+
+        #comments {
+            padding-left: 20px;
+        }
+    </style>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Bungoma Community Clinic</h1>
+        <h2>Book an appointment</h2>
+        <img src="clinic.svg" alt="Bungoma Community Clinic building">
+
+        <form id="booking-form" novalidate>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name"
+                   aria-describedby="name-error" aria-invalid="false" required>
+            <p class="error" id="name-error" role="alert" hidden></p>
+
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" inputmode="numeric"
+                   autocomplete="tel" pattern="0[17][0-9]{8}"
+                   aria-describedby="phone-error" aria-invalid="false" required>
+            <p class="error" id="phone-error" role="alert" hidden></p>
+
+            <button type="submit">Book appointment</button>
+            <p id="result" role="status" aria-live="polite"></p>
+        </form>
+
+        <h2>Leave a comment</h2>
+        <form id="comment-form" novalidate>
+            <label for="comment">Comment</label>
+            <input id="comment" name="comment" type="text" maxlength="200"
+                   aria-describedby="comment-error" aria-invalid="false" required>
+            <p class="error" id="comment-error" role="alert" hidden></p>
+            <button type="submit">Post comment</button>
+            <p id="comment-status" role="status" aria-live="polite"></p>
+        </form>
+        <section aria-labelledby="comments-heading">
+            <h2 id="comments-heading">Comments</h2>
+            <div id="comments"></div>
+        </section>
+
+        <section id="clinic-hours" aria-labelledby="hours-heading">
+            <h2 id="hours-heading">Clinic hours</h2>
+            <p>Contact the clinic for its current opening hours.</p>
+        </section>
+        <p>For opening hours, see <a href="#clinic-hours">clinic hours</a>.</p>
+    </main>
+</body>
+</html>

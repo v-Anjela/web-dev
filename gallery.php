@@ -1,38 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="View pictures and multimedia from our events.">
-    <title>Event Booking Platform | Gallery</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+<?php
+$pageTitle = "Event Booking Platform | Gallery";
+$pageHeading = "Event Gallery";
+$pageSubtitle = "Explore moments from our events.";
+require __DIR__ . "/includes/header.php";
+?>
 
-<body>
-
-    <header>
-        <div class="header-container">
-            <a href="index.html" class="logo-link">
-                <img src="images/logo.png" alt="Event Booking Platform Logo" class="logo">
-            </a>
-
-            <h1>Event Gallery</h1>
-            <p>Explore moments from our events.</p>
-        </div>
-
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="data.html">Events Table</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
+<main>
 
         <section class="content-section">
             <h2>Event Pictures</h2>
@@ -40,17 +13,17 @@
             <div class="gallery-container">
 
                 <figure>
-                    <img src="images/gallery1.jpg" alt="People enjoying a music concert">
+                    <img src="images/concert.jpg" alt="Concert audience celebrating beneath falling confetti">
                     <figcaption>Music Concert</figcaption>
                 </figure>
 
                 <figure>
-                    <img src="images/gallery2.jpg" alt="Participants attending a conference">
+                    <img src="images/conference.jpg" alt="Audience attending a technology conference">
                     <figcaption>Technology Conference</figcaption>
                 </figure>
 
                 <figure>
-                    <img src="images/gallery3.jpg" alt="Guests celebrating at a party">
+                    <img src="images/party.jpg" alt="Colorful balloons arranged for a celebration">
                     <figcaption>Birthday Party</figcaption>
                 </figure>
 
@@ -105,23 +78,18 @@
         <section class="video-section">
             <h2>Event Video</h2>
 
-            <video controls width="600" height="350" poster="images/video-poster.jpg">
+            <video controls width="600" height="350" poster="images/banner.jpg">
                 <source src="media/event-intro.mp4" type="video/mp4">
                 Your browser does not support HTML5 video.
             </video>
         </section>
 
         <aside class="notice">
-            <h3>Want to Attend an Event?</h3>
+            <h2>Want to Attend an Event?</h2>
             <p>Visit our events page to discover available events.</p>
-            <a href="data.html">Explore Events</a>
+            <a href="data.php">Explore Events</a>
         </aside>
 
     </main>
 
-    <footer>
-        <p>&copy; 2026 Event Booking Platform. All rights reserved.</p>
-    </footer>
-
-</body>
-</html>
+<?php require __DIR__ . "/includes/footer.php"; ?>

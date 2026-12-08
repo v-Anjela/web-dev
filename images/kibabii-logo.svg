@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+  <defs><linearGradient id="seal" x2="1" y2="1"><stop stop-color="#14532d"/><stop offset="1" stop-color="#16a34a"/></linearGradient></defs>
+  <circle cx="110" cy="110" r="104" fill="#f8fafc" stroke="#14532d" stroke-width="8"/>
+  <circle cx="110" cy="110" r="83" fill="url(#seal)"/>
+  <path d="M62 88q24-18 48 0 24-18 48 0v58q-24-18-48 0-24-18-48 0z" fill="#fff"/>
+  <path d="M110 88v58" stroke="#166534" stroke-width="5"/>
+  <path d="M77 73h66" stroke="#fde68a" stroke-width="8" stroke-linecap="round"/>
+  <text x="110" y="177" fill="#fff" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">KIBU</text>
+</svg>

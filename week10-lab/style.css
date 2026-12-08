@@ -1,0 +1,109 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #F4F6F9;
+    color: #172554;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+main {
+    width: min(100%, 760px);
+    margin: 0 auto;
+}
+
+form,
+section {
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+}
+
+label {
+    display: block;
+    margin: 12px 0 4px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    max-width: 500px;
+    min-height: 42px;
+    padding: 8px 10px;
+    border: 1px solid #64748B;
+    border-radius: 4px;
+    font: inherit;
+}
+
+button {
+    min-height: 44px;
+    margin: 8px 8px 8px 0;
+    padding: 8px 16px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #2563EB;
+    color: #FFFFFF;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+    outline: 3px solid #F28C28;
+    outline-offset: 2px;
+}
+
+.error {
+    margin: 4px 0 12px;
+    color: #B91C1C;
+    font-size: 14px;
+}
+
+.error:empty {
+    display: none;
+}
+
+.invalid {
+    border: 2px solid #B91C1C;
+}
+
+#taskList {
+    padding-left: 24px;
+}
+
+#taskList li {
+    margin: 8px 0;
+}
+
+.dark {
+    background-color: #111827;
+    color: #F9FAFB;
+}
+
+.dark form,
+.dark section {
+    border-color: #64748B;
+    background-color: #1F2937;
+    color: #F9FAFB;
+}
+
+.dark input,
+.dark select {
+    background-color: #111827;
+    color: #F9FAFB;
+}
+
+.dark .error {
+    color: #FCA5A5;
+}

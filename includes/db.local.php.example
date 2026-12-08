@@ -1,0 +1,7 @@
+<?php
+return [
+    "host" => "localhost",
+    "name" => "event_booking_db",
+    "user" => "root",
+    "password" => ""
+];

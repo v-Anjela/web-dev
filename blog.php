@@ -1,38 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Read the latest news and articles about events.">
-    <title>Event Booking Platform | Blog</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+<?php
+$pageTitle = "Event Booking Platform | Blog";
+$pageHeading = "Our Event Blog";
+$pageSubtitle = "News, tips, and updates about events.";
+require __DIR__ . "/includes/header.php";
+?>
 
-<body>
-
-    <header>
-        <div class="header-container">
-            <a href="index.html" class="logo-link">
-                <img src="images/logo.png" alt="Event Booking Platform Logo" class="logo">
-            </a>
-
-            <h1>Our Event Blog</h1>
-            <p>News, tips, and updates about events.</p>
-        </div>
-
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="data.html">Events Table</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
+<main>
 
         <article class="blog-post">
             <header>
@@ -45,8 +18,8 @@
             </header>
 
             <figure>
-                <img src="images/concert.jpg" alt="Music fans enjoying a concert">
-                <figcaption>A lively music concert experience.</figcaption>
+                <img src="images/concert.jpg" alt="Concert audience celebrating beneath falling confetti">
+                <figcaption>An energetic crowd enjoys a live concert.</figcaption>
             </figure>
 
             <p>
@@ -76,8 +49,8 @@
             </header>
 
             <figure>
-                <img src="images/conference.jpg" alt="Participants attending a conference">
-                <figcaption>Learning and networking at conferences.</figcaption>
+                <img src="images/conference.jpg" alt="Audience attending a technology conference">
+                <figcaption>A conference audience follows the presentation.</figcaption>
             </figure>
 
             <p>
@@ -96,16 +69,11 @@
         </article>
 
         <aside class="notice">
-            <h3>Explore More</h3>
+            <h2>Explore More</h2>
             <p>Find exciting events and book your tickets today.</p>
-            <a href="data.html">View Events</a>
+            <a href="data.php">View Events</a>
         </aside>
 
     </main>
 
-    <footer>
-        <p>&copy; 2026 Event Booking Platform. All rights reserved.</p>
-    </footer>
-
-</body>
-</html>
+<?php require __DIR__ . "/includes/footer.php"; ?>

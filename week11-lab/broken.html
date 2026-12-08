@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Page</title>
+  <style>
+    body { font-size: 11px; color: #AAAAAA; background: #FFFFFF; }
+    *:focus { outline: none; }
+    .bad { border: 2px solid red; }
+    .btn { background: #EEEEEE; padding: 4px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Bungoma Community Clinic</h1>
+  <h4>Book an appointment</h4>
+  <img src="clinic.jpg">
+
+  <input id="name" placeholder="Name">
+  <input id="phone" placeholder="Phone">
+  <div class="btn" onclick="book()">Book</div>
+  <p id="result"></p>
+
+  <h4>Leave a comment</h4>
+  <input id="comment" placeholder="Comment">
+  <div class="btn" onclick="post()">Post</div>
+  <div id="comments"></div>
+
+  <p>For opening hours <a href="hours.html">click here</a>.</p>
+
+  <script>
+    function book() {
+      const phone = document.getElementById("phone"); if (phone.value.length < 10) { phone.classList.add("bad"); } else { document.getElementById("result").innerHTML = "Booked for " + document.getElementById("name").value; }
+    }
+    function post() {
+      const c = document.getElementById("comment").value; document.getElementById("comments").innerHTML += "<p>" + c + "</p>";
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Week 8 Lab</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <button id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav id="menu" class="hidden" aria-label="Main navigation">
+            <a href="#">Home</a>
+            <a href="#">Units</a>
+            <a href="#">Results</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Week 8 Lab</h1>
+
+        <section>
+            <h2>Functions</h2>
+            <button id="helloBtn" type="button">Say hello</button>
+            <p id="msg" aria-live="polite"></p>
+        </section>
+
+        <section>
+            <h2>Short bio</h2>
+            <label for="bio">Short bio (max 100 characters)</label>
+            <textarea id="bio" maxlength="100"></textarea>
+            <p id="charCount" aria-live="polite">0 / 100</p>
+        </section>
+
+        <section>
+            <h2>Unit selection</h2>
+            <label for="unitSelect">Choose a unit</label>
+            <select id="unitSelect">
+                <option value="">-- select --</option>
+                <option value="CSC 2130">CSC 2130</option>
+                <option value="CSC 2110">CSC 2110</option>
+                <option value="MAT 2101">MAT 2101</option>
+            </select>
+            <p id="unitInfo" aria-live="polite"></p>
+        </section>
+
+        <section>
+            <h2>Contact form</h2>
+            <form id="contactForm">
+                <label for="email">Email</label>
+                <input id="email" type="email">
+                <label for="message">Message</label>
+                <textarea id="message"></textarea>
+                <button type="submit">Send</button>
+            </form>
+            <p id="formMsg" aria-live="polite"></p>
+        </section>
+
+        <section>
+            <h2>Mini marks calculator</h2>
+            <form id="marksForm">
+                <label for="markUnit">Unit code</label>
+                <input id="markUnit" type="text" maxlength="20" required>
+                <label for="markValue">Mark</label>
+                <input id="markValue" type="number" min="0" max="100" step="1" required>
+                <button type="submit">Add mark</button>
+            </form>
+            <p id="marksError" role="status" aria-live="polite"></p>
+            <ul id="marksList" aria-live="polite"></ul>
+            <p id="marksAverage">Average mark: No marks yet</p>
+            <p id="overallGrade">Overall grade: —</p>
+        </section>
+    </main>
+</body>
+</html>
